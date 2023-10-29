@@ -1,5 +1,5 @@
 <div align="center">
-    <a href="https://github.com/WehrWolff/babel"><img src="/media/hint.png"></a>
+    <a href="https://github.com/WehrWolff/babel"><img src="https://github.com/WehrWolff/vscode-babel/blob/main/media/hint.png"></a>
 </div>
 
 # Welcome to the vscode-babel wiki!
