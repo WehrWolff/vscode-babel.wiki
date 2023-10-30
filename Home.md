@@ -41,7 +41,7 @@ New developers may find the notes in [CONTRIBUTING](https://github.com/WehrWolff
 
 ### From the VS Code extensions tab
 
-Navigate to the VS Code extension tab and search for `Babel`. Alternatively you can find the extension on the VS Code [marketplace](https://marketplace.visualstudio.com/vscode). <br>
+Navigate to the VS Code extension tab and search for `Babel`. Alternatively you can find the extension on the VS Code [marketplace](https://marketplace.visualstudio.com/vscode).
 `This is currently not available as the extension is not released to the marketplace.`
 
 ### From .vsix file
@@ -52,13 +52,11 @@ Navigate to the VS Code extensions tab and click on the three dots above the sea
 
 ### Installing an unreleased version
 
-> :warning: **Warning** <br>
-> Most of the time it is not advised that you install an unreleased version, as these are are more likely to include bugs and potentially security issues. Everything that is unreleased can differ from previous versions, some functionalities might be (temporarily) removed, so there is not even a guarantee that your installation will work at all.
+- :warning: Most of the time it is not advised that you install an unreleased version, as these are are more likely to include bugs and potentially security issues. Everything that is unreleased can differ from previous versions, some functionalities might be (temporarily) removed, so there is not even a guarantee that your installation will work at all.
 
 If you still want to proceed you can follow the steps below:
 
-> :bangbang: **Alert** <br>
-> :rotating_light: **<u>Make sure that the latest commit was not to recent, that all checks have passed and that you are on the</u> `main` 
+- :rotating_light: **<u>Make sure that the latest commit was not to recent, that all checks have passed and that you are on the</u> `main` 
   <u>branch.</u>** :rotating_light:
 
 **If this is not the case there really are no guarantees anymore. You better know damn well what you are doing! And you reading this guide is probably already a massive red flag.**
