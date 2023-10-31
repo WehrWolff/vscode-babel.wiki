@@ -56,14 +56,14 @@ Navigate to the VS Code extensions tab and click on the three dots above the sea
 
 If you still want to proceed you can follow the steps below:
 
-- :rotating_light: **<u>Make sure that the latest commit was not to recent, that all checks have passed and that you are on the</u> `main` 
+- :rotating_light: **<u>Make sure that the latest commit was not too recent, that all checks have passed and that you are on the</u> `main` 
   <u>branch.</u>** :rotating_light:
 
 **If this is not the case there really are no guarantees anymore. You better know damn well what you are doing! And you reading this guide is probably already a massive red flag.**
 
 Head over to the [source code](https://github.com/WehrWolff/vscode-babel/tree/main). Click on the green Code button and press Download ZIP (make sure you are in the Local tab). Extract all files once your download has finished.
 
-Alternatively you can run the following command:
+Alternatively you can run the following command ([install git if the command wasn't found](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)):
 
     git clone https://github.com/WehrWolff/vscode-babel.git
 
@@ -82,7 +82,7 @@ The source code is organized as follows:
 
 | Directory         | Contents                                           |
 | -                 | -                                                  |
-| `dist/`           | compiled files.                                    |
+| `dist/`           | compiled files                                     |
 | `media/`          | design for the repository                          |
 | `resources/`      | design for the extension (logos, file icons, etc.) |
 | `src/`            | source for Babel Language Support core             |
