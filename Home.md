@@ -52,12 +52,13 @@ Navigate to the VS Code extensions tab and click on the three dots above the sea
 
 ### Installing an unreleased version
 
-- :warning: Most of the time it is not advised that you install an unreleased version, as these are are more likely to include bugs and potentially security issues. Everything that is unreleased can differ from previous versions, some functionalities might be (temporarily) removed, so there is not even a guarantee that your installation will work at all.
+> [!NOTE]
+> Most of the time it is not advised that you install an unreleased version, as these are are more likely to include bugs and potentially security issues. Everything that is unreleased can differ from previous versions, some functionalities might be (temporarily) removed, so there is not even a guarantee that your installation will work at all.
 
 If you still want to proceed you can follow the steps below:
 
-- :rotating_light: **<u>Make sure that the latest commit was not too recent, that all checks have passed and that you are on the</u> `main` 
-  <u>branch.</u>** :rotating_light:
+> [!WARNING]
+> **Make sure that the latest commit was not too recent, that all checks have passed and that you are on the `main` branch.**
 
 **If this is not the case there really are no guarantees anymore. You better know damn well what you are doing! And you reading this guide is probably already a massive red flag.**
 
